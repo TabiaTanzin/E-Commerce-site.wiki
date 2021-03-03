@@ -1,4 +1,4 @@
-##Naming Conventions
+## Naming Conventions
  1.Variable names must be in Camel case starting with lower case.
  Example: 
  audioSystem, myName,studentId
