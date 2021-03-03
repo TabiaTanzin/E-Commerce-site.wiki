@@ -7,7 +7,7 @@
 
 2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
 
-  ** Example:**
+  **Example:**
 
      MAX_ITERATIONS, COLOR_RED
 
