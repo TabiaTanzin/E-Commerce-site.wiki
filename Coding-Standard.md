@@ -27,7 +27,7 @@ class Person
  7.Arrays should be declared with their brackets next to the variable name.
  Example:double vertex[];
 
-##Specific Naming Conventions
+## Specific Naming Conventions
 1.is prefix should be used for boolean variables and methods.
 Example:isSet, isVisible, isFinished, isFound, isOpen
 
@@ -41,27 +41,27 @@ nPoints, nLines
 tableNo, employeeNo
 
 
-##Exception Names:
+## Exception Names:
 Because exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” on your exception names (if the exception actually is an error).
 
-##Types:
+## Types:
 Type conversions must always be done explicitly. Never rely on implicit type conversion.
 floatValue = (float) intValue;
 
-##Loops:
+## Loops:
 1.Loop control statements must be included in the for() or while() construction.
-#for Loop:
+# for Loop:
 sum = 0;                 
 for (i = 0; i < 100; i++)
   sum += value[i];
 
-#while Loop:
+# while Loop:
 boolean isDone = false; 
 while (!isDone) {           
                        
 }                       
 
-##Layout:
+## Layout:
 1.Basic indentation should be 2.
 Example:
 for (i = 0; i < nElements; i++)
@@ -88,7 +88,7 @@ finally {
 }
 
 
-##White Space
+## White Space
 Operators should be surrounded by a space character.
 - Reserved words should be followed by a white space.
 - Commas should be followed by a white space.
@@ -103,9 +103,9 @@ case 100 :
 for (i = 0; i < 10; i++) {
 
 
-##Variable Ordering : 
+## Variable Ordering : 
 1.Class variables order should be Public, Protected, Private.
 
-##Method Ordering:
+## Method Ordering:
 1.Methods order should be Constructor , Public method , Protected method ,Private method.
 
