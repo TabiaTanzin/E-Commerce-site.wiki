@@ -22,7 +22,11 @@ audioSystem, myName,studentId
 
  **Example:**
 
- Interface myInterface:           
+ interface <interface_name>{  
+      
+    // declare constant fields  
+    
+}             
 
 5. Names representing methods must be verbs and written in Camel case starting with lower case.
 
