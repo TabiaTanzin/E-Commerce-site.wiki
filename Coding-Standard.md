@@ -3,7 +3,7 @@
 
    **Example:**
 
-     audioSystem, myName,studentId
+      audioSystem, myName,studentId
 
 2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
 
@@ -15,16 +15,16 @@
 
    **Example:**
 
-     class MyClass:
-          ….x = 5
+      class MyClass:
+          // ….x = 5
  
 4. Interface Name:Interface names should be use Camel Casing convention 
 
    **Example:**
 
-     interface <interface_name>{  
+      interface <interface_name>{  
       
-    // declare constant fields  
+        // declare constant fields  
     
     }             
 
@@ -32,23 +32,23 @@
 
   ** Example:**
 
-     getName(), computeTotalWidth()
+      getName(), computeTotalWidth()
 
 6. Private class variables should have underscore (_) suffix.
 
   **Example:**
 
-    class Person
-    {
-      private String  name_;
-      ...
-    }
+     class Person{
+
+       private String  name_;
+       ...
+     }
 
 7. Arrays should be declared with their brackets next to the variable name.
 
   **Example:**
 
-    double vertex[];
+     double vertex[];
 
 ## Specific Naming Conventions
 
