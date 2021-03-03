@@ -1,53 +1,69 @@
 ## Naming Conventions
- 1.Variable names must be in Camel case starting with lower case.
+1.Variable names must be in Camel case starting with lower case.
 
  Example: 
 
  audioSystem, myName,studentId
 
- 2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
+2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
 
  Example: 
+
  MAX_ITERATIONS, COLOR_RED
 
- 3.Class names should normally use the Pascal Casing convention.
+3.Class names should normally use the Pascal Casing convention.
+
  Example:
+
  class MyClass:
     ….x = 5
 
- 4.Interface Name:Interface names should be use Camel Casing convention 
+4.Interface Name:Interface names should be use Camel Casing convention 
 
  Example:
+
  Interface myInterface:           
 
- 5.Names representing methods must be verbs and written in Camel case starting with lower case.
+5.Names representing methods must be verbs and written in Camel case starting with lower case.
 
  Example:
+
  getName(), computeTotalWidth()
 
- 6.Private class variables should have underscore (_) suffix.
+6.Private class variables should have underscore (_) suffix.
 
 Example:
+
 class Person
 {
   private String  name_;
   ...
 }
- 7.Arrays should be declared with their brackets next to the variable name.
+7.Arrays should be declared with their brackets next to the variable name.
 
- Example:double vertex[];
+ Example:
+
+ double vertex[];
 
 ## Specific Naming Conventions
 1.is prefix should be used for boolean variables and methods.
 Example:isSet, isVisible, isFinished, isFound, isOpen
 
 2.Plural form should be used on names representing a collection of objects.
+Example:
+
 int[]      values;
 
 3.n prefix should be used for variables representing a number of objects.
+
+Example:
+
 nPoints, nLines
 
 4.No suffix should be used for variables representing an entity number.
+
+Example:
+
 tableNo, employeeNo
 
 
@@ -56,16 +72,21 @@ Because exceptions should be classes, the class naming convention applies here. 
 
 ## Types:
 Type conversions must always be done explicitly. Never rely on implicit type conversion.
+
+Example:
+
 floatValue = (float) intValue;
 
 ## Loops:
 1.Loop control statements must be included in the for() or while() construction.
-# for Loop:
+
+Example:
+ for Loop:
 sum = 0;                 
 for (i = 0; i < 100; i++)
   sum += value[i];
 
-# while Loop:
+while Loop:
 boolean isDone = false; 
 while (!isDone) {           
                        
@@ -106,6 +127,7 @@ Operators should be surrounded by a space character.
 - Semicolons in for statements should be followed by a space character.
 
 Example:
+
 a = (b + c) * d;              
 while (true) {                
 doSomething (a, b, c, d);     
@@ -114,8 +136,8 @@ for (i = 0; i < 10; i++) {
 
 
 ## Variable Ordering : 
-1.Class variables order should be Public, Protected, Private.
+Class variables order should be Public, Protected, Private.
 
 ## Method Ordering:
-1.Methods order should be Constructor , Public method , Protected method ,Private method.
+Methods order should be Constructor , Public method , Protected method ,Private method.
 
