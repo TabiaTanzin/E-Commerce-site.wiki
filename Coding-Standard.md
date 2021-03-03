@@ -7,13 +7,14 @@
 
 2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
 
-  ** Example: **
+  ** Example:**
 
      MAX_ITERATIONS, COLOR_RED
 
 3. Class names should normally use the Pascal Casing convention.
 
    **Example:**
+
      class MyClass:
           ….x = 5
  
@@ -148,7 +149,8 @@ Operators should be surrounded by a space character.
 
   **Example:**
 
-    a = (b + c) * d;              
+    a = (b + c) * d;
+              
     while (true) {                
     doSomething (a, b, c, d);     
     case 100 :                    
