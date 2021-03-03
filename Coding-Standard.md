@@ -1,9 +1,7 @@
 ## Naming Conventions
 1. Variable names must be in Camel case starting with lower case.
-
-**Example:**
-
-audioSystem, myName,studentId
+   **Example:**
+     audioSystem, myName,studentId
 
 2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
 
