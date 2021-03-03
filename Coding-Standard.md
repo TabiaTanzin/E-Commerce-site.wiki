@@ -1,23 +1,32 @@
 ## Naming Conventions
  1.Variable names must be in Camel case starting with lower case.
+
  Example: 
+
  audioSystem, myName,studentId
+
  2. Names representing constants (final variables) must be all uppercase using underscore to separate words.
+
  Example: 
  MAX_ITERATIONS, COLOR_RED
+
  3.Class names should normally use the Pascal Casing convention.
  Example:
  class MyClass:
     ….x = 5
+
  4.Interface Name:Interface names should be use Camel Casing convention 
+
  Example:
  Interface myInterface:           
 
  5.Names representing methods must be verbs and written in Camel case starting with lower case.
+
  Example:
  getName(), computeTotalWidth()
 
  6.Private class variables should have underscore (_) suffix.
+
 Example:
 class Person
 {
@@ -25,6 +34,7 @@ class Person
   ...
 }
  7.Arrays should be declared with their brackets next to the variable name.
+
  Example:double vertex[];
 
 ## Specific Naming Conventions
