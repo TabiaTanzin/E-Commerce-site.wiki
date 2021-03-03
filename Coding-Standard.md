@@ -13,7 +13,7 @@ audioSystem, myName,studentId
 
 3. Class names should normally use the Pascal Casing convention.
 
- **Example:**
+**Example:**
 
  class MyClass:
     ….x = 5
@@ -39,6 +39,7 @@ class Person
   private String  name_;
   ...
 }
+
 7. Arrays should be declared with their brackets next to the variable name.
 
  **Example:**
